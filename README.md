@@ -20,7 +20,7 @@ Ensure you have Docker installed on your machine. You can download and install D
 
     ```bash
     git clone https://github.com/WH2710/Docker-roadmap.git
-    cd hello-docker
+    cd Docker-roadmap
     ```
 
 2. **Build the Docker image**:
