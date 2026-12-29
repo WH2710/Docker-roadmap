@@ -1,5 +1,7 @@
 FROM alpine:latest
 
-ARG name=WH
+ARG name=Captain
 
-CMD [ "echo" , "Hello, ${name}!" ]
+ENV name=${name}
+
+CMD echo "Hello, ${name}!"
